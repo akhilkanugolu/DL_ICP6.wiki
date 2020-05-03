@@ -20,9 +20,9 @@ Task 2:
 
 Task 3:
 
-![](https://github.com/akhilkanugolu/DL_ICP6/blob/master/t3.1.png)
+![](https://github.com/akhilkanugolu/DL_ICP6/blob/master/t3.1.jpg)
 ![](https://github.com/akhilkanugolu/DL_ICP6/blob/master/t3.2.png)
-![](https://github.com/akhilkanugolu/DL_ICP6/blob/master/t3.3.png)
+![](https://github.com/akhilkanugolu/DL_ICP6/blob/master/t3.3.jpg)
 ![](https://github.com/akhilkanugolu/DL_ICP6/blob/master/t3.4.png)
 
 Task 4:
